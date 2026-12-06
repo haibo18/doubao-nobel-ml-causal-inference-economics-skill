@@ -45,7 +45,7 @@ The open proposition is under which family of assumptions the consistency, asymp
 3. Athey, S., Tibshirani, J., & Wager, S. (2019). Generalized Random Forests. Annals of Statistics, 47(2), 1148–1178. Publication list on the Stanford profile. https://profiles.stanford.edu/susan-athey
 4. Athey, S., Imbens, G. W., & Wager, S. (2018). Approximate Residual Balancing: Debiased Inference of Average Treatment Effects in High Dimensions. Journal of the Royal Statistical Society Series B, 80(4), 597–623. https://profiles.stanford.edu/susan-athey
 5. Abadie, A., Athey, S., Imbens, G. W., & Wooldridge, J. M. (2020). Sampling-Based versus Design-Based Uncertainty in Regression Analysis. Econometrica, 88(1), 265–296. https://profiles.stanford.edu/susan-athey
-6. Susan Ahey faculty page (research interests, application areas, appointments and honors), Stanford GSB. https://www.gsb.stanford.edu/faculty-research/faculty/susan-athey
+6. Susan Athey faculty page (research interests, application areas, appointments and honors), Stanford GSB. https://www.gsb.stanford.edu/faculty-research/faculty/susan-athey
 7. IMF F&D (2019). Economist as Engineer: Profile of Stanford's Susan Athey. https://www.imf.org/en/publications/fandd/issues/2019/06/profile-stanford-economist-susan-athey-people
 8. Stanford GSB Faculty Voices: Susan Athey. https://www.gsb.stanford.edu/faculty-research/faculty/voices/susan-athey
 9. Public report on the 2026 Clarivate Citation Laureates (Athey and Varian, economics of information technology; Chinese-language relay). https://finance.sina.com.cn/jjxw/2026-10-11/doc-iniuwcye0611511.shtml.md
